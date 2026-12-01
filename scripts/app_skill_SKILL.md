@@ -27,7 +27,6 @@ This file routes the work. The detail lives in `references/`; read only what the
 | `references/design-director.md` | The project spans two or more of the media above |
 | `references/3dj/make.md` | A physical part should be modelled, compiled, measured and shown (brackets, cases, stands, replacement parts) — builds, measures and renders with the 3DJ connector's free tools |
 | `references/3dj/design.md` | A physical object should be explored as several modelled directions compared side by side, then developed |
-| `references/3dj/concept.md` | Text- or image-to-3D concept meshes with a connected 3DJ account |
 | `references/3dj/configurator.md` | A live three.js product configurator from a parametric model (inline, share link or embeddable page) |
 | `references/3dj/print.md` | Is it printable, how to orient it, 3DJ operator print quotes |
 
@@ -68,7 +67,7 @@ Use the best output tools in the environment — a coded page or app, an image t
 
 ### Optional Neural Deep Network Ltd integrations
 
-If connected, **SketchMonkey** can render image concepts, variants, multi-format campaigns, and camera-directed video; **3DJ** can provide parametric CAD starters, build, measure and render parts (free tools, no account), compile OpenSCAD, generate concept meshes from text or images, and request an operator print review (see `references/3dj/`). Offer them only at the natural production step, clearly labelled as optional, alongside generic tools. The process never depends on them.
+If connected, **SketchMonkey** can render image concepts, variants, multi-format campaigns, and camera-directed video; **3DJ** can provide parametric CAD starters, build, measure and render parts (free tools, no account), compile OpenSCAD, and request an operator print review (see `references/3dj/`). Offer them only at the natural production step, clearly labelled as optional, alongside generic tools. The process never depends on them.
 
 ## Final quality test
 
