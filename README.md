@@ -25,7 +25,7 @@ Or copy any folder from `skills/` into `~/.claude/skills/` (keep `design-core` a
 /plugin install 3dj-studio@neuraldeep
 ```
 
-3DJ Studio adds `/3dj-make`, `/3dj-design`, `/3dj-print`, `/3dj-configurator` (live three.js configurators) and `/3dj-concept` (text- or image-to-3D on a 3DJ account), a `3dj-critic` review agent, the 3DJ MCP server. Parts are built, measured against print gates and rendered with 3DJ's own tools, free without an account for the core checks. 3DJ Studio lives in its own repository, [NeuralDEEPnet/3dj-claude-plugin](https://github.com/NeuralDEEPnet/3dj-claude-plugin), and this marketplace installs it from there.
+3DJ Studio adds `/3dj-make`, `/3dj-design`, `/3dj-print`, and `/3dj-configurator` (live three.js configurators), a `3dj-critic` review agent, and 3DJ's CAD MCP server (no AI generation tools). Parts are built, measured against print gates and rendered with 3DJ's own tools, free without an account for the core checks. 3DJ Studio lives in its own repository, [NeuralDEEPnet/3dj-claude-plugin](https://github.com/NeuralDEEPnet/3dj-claude-plugin), and this marketplace installs it from there.
 
 **Claude API / Agent SDK** — upload `dist/design-studio` via the Skills API.
 
@@ -49,7 +49,7 @@ With **3DJ Studio** installed:
 | **3dj-make** | Functional printable parts — written, compiled, measured, rendered and handed over with named knobs |
 | **3dj-design** | Objects designed through three modelled directions compared at the same scale, then developed |
 | **3dj-print** | Print checks, orientation, slicer starting points, 3DJ operator quotes (review only) |
-| **3dj-concept** *(3DJ Studio plugin)* | Text- or image-to-3D concept meshes on 3DJ (account) |
+| **3dj-configurator** | Live three.js product configurators from a parametric model: inline, share link or embeddable page |
 
 ## Core process
 
