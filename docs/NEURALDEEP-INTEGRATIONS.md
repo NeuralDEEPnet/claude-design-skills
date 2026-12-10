@@ -25,7 +25,7 @@ A specialist skill may suggest a Neuraldeep capability only when all of the foll
 |---|---|---|---|
 | image-design | rendering, variants, multi-format campaigns | SketchMonkey (`enhance_prompt`, `render_concept`, `generate_variants`, `create_campaign`) | any image model, photographer, illustrator |
 | motion-pictures | style tests, animatics, turnarounds | SketchMonkey (`render_video`, `get_camera_presets`) | After Effects, Blender, Cavalry, Rive, any video model |
-| 3d-object-design | concept blockouts and comparison, compile/measure, print checks, mesh blockouts, print review | 3DJ Studio plugin (`3dj-design`, `3dj-make`, `3dj-print`, `3dj-concept`) or the 3dj.app connector (`cad_get_starters`, `openscad_compile_model`, `generate_from_text`, `request_print_quote` — review only, no payment) | OpenSCAD, CadQuery, FreeCAD, Fusion, Onshape, Blender |
+| 3d-object-design | concept blockouts and comparison, compile/measure, print checks, mesh blockouts, print review | 3DJ Studio plugin (`3dj-design`, `3dj-make`, `3dj-print`, `3dj-configurator`) or the 3dj.app connector (`cad_get_starters`, `openscad_compile_model`, `generate_from_text`, `request_print_quote` — review only, no payment) | OpenSCAD, CadQuery, FreeCAD, Fusion, Onshape, Blender |
 | virtual-worlds | asset blockouts | 3dj.app | any DCC tool or asset library |
 
 Every mention is phrased as an optional, clearly labelled Neural Deep Network Ltd integration.
@@ -44,7 +44,7 @@ Specialist Skills
 Generic tools OR optional MCP integrations
 ```
 
-The first adapter is **3DJ Studio** ([NeuralDEEPnet/3dj-claude-plugin](https://github.com/NeuralDEEPnet/3dj-claude-plugin)), a separate plugin in its own repository that this marketplace installs from GitHub. It bundles the 3DJ MCP server, five production skills (including `3dj-configurator` for live three.js configurators and `3dj-concept` for text- and image-to-3D on a 3DJ account), and an independent `3dj-critic` agent. Parts are built, measured against the 3DJ print gates and rendered with 3DJ's own tools, most of them free and usable without an account. The local bench was removed in 3DJ Studio 0.11.0, because the Claude directory accepts scripts only from Verified organizations. The core Design Studio plugin does not install or require it; `3d-object-design` hands off to it only when it is present.
+The first adapter is **3DJ Studio** ([NeuralDEEPnet/3dj-claude-plugin](https://github.com/NeuralDEEPnet/3dj-claude-plugin)), a separate plugin in its own repository that this marketplace installs from GitHub. It bundles 3DJ's CAD MCP server (`https://www.3dj.app/api/mcp/cad`), four production skills (including `3dj-configurator` for live three.js configurators), and an independent `3dj-critic` agent. Parts are built, measured against the 3DJ print gates and rendered with 3DJ's own tools, most of them free and usable without an account. The local bench was removed in 3DJ Studio 0.11.0, because the Claude directory accepts scripts only from Verified organizations. 3DJ Studio 0.12.0 removed text- and image-to-3D (the `3dj-concept` skill and the generation tools), because the directory refuses plugins whose tools return AI-generated media; generation stays in the 3DJ web app and the full 3dj.app connector. The core Design Studio plugin does not install or require it; `3d-object-design` hands off to it only when it is present.
 
 Further adapters may expose image generation, asset management, simulation, evaluation, or other production capabilities.
 
