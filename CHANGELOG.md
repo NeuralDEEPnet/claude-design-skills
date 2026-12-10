@@ -2,11 +2,11 @@
 
 ## Unreleased — 2026-12-10 — triggering and model-vs-part measurement
 
-Mirrored from the Codex edition v0.5.0 (shared skill bodies):
+Mirrored from the Codex edition v0.6.0 (shared skill bodies):
 
 - **Triggering**: a behavioral run of the shared bodies showed skills not loading on short asks ("just confirm it's ready to print", "quick 404 page", "one HTML file"); with the description fixes they loaded in every run. `design-review` now claims readiness checks of OpenSCAD or CAD code and hands print orders to the 3DJ Studio print skill; `software-design` claims quick single-file pages. 3 trigger queries added.
 - **design-review** and the **Design Receipt**: a kernel measures the model, not the printed part; the ± dimension bands apply to real-world dimensions; an unbuilt part is "not verified", with values labelled `inferred` or `assumed`.
-- Results of that run are recorded in the Codex edition's `docs/EVAL-RESULTS.md` (v0.5.0); no run was made in this repository.
+- Results of that run are recorded in the Codex edition's `docs/EVAL-RESULTS.md` (v0.6.0); no run was made in this repository.
 
 ## v0.6.0 — Robotics — 2026-12-10
 
