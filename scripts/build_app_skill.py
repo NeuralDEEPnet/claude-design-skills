@@ -26,6 +26,8 @@ REFS = {
     "motion-pictures": "motion-pictures.md",
     "virtual-worlds": "virtual-worlds.md",
     "design-review": "design-review.md",
+    "robot-design": "robot-design.md",
+    "robot-software": "robot-software.md",
 }
 
 
@@ -43,8 +45,13 @@ def relink(text: str) -> str:
     text = text.replace("`references/learning-loop.md`", "`learning-loop.md`")
     text = text.replace("../design-core/references/design-receipt.md", "design-receipt.md")
     text = text.replace("`references/design-receipt.md`", "`design-receipt.md`")
-    for s in ("software-design", "image-design", "3d-object-design", "motion-pictures", "virtual-worlds"):
+    for s in ("software-design", "image-design", "3d-object-design", "motion-pictures", "virtual-worlds",
+              "robot-design", "robot-software"):
         text = text.replace(f"`../{s}/SKILL.md`", f"`{s}.md`")
+    text = text.replace("../robot-design/references/stack-2026.md", "robot-stack-2026.md")
+    text = text.replace("`references/stack-2026.md`", "`robot-stack-2026.md`")
+    text = text.replace("`references/cad-to-description.md`", "`cad-to-description.md`")
+    text = text.replace("`../../robot-design/SKILL.md`", "`robot-design.md`").replace("`../../robot-software/SKILL.md`", "`robot-software.md`")
     text = text.replace("the `design-review` skill", "`design-review.md`")
     text = text.replace("route to `design-review`", "read `design-review.md`")
     text = text.replace("../design-core/SKILL.md", "core-process.md")
@@ -68,6 +75,9 @@ def main() -> None:
     for ref in ("templates.md", "house-style.md", "learning-loop.md", "design-receipt.md"):
         src = (SKILLS / "design-core" / "references" / ref).read_text()
         (OUT / "references" / ref).write_text(relink(src))
+    for src_path, ref in ((SKILLS / "robot-design" / "references" / "stack-2026.md", "robot-stack-2026.md"),
+                          (SKILLS / "robot-software" / "references" / "cad-to-description.md", "cad-to-description.md")):
+        (OUT / "references" / ref).write_text(relink(src_path.read_text()))
     build_3dj()
     print(f"built {OUT}")
 

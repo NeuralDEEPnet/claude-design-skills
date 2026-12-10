@@ -11,6 +11,8 @@ Industrial-design process: user and package first, silhouette and proportion bef
 
 product brief · use-scenario panel · market/reference scan · package/envelope · design DNA · thumbnails · architecture concepts · silhouette/proportion · senior critique · 3D blockout · surface/detail · CMF · prototype/manufacturing review · handoff.
 
+If the object moves, senses or acts near people (a robot, an actuated product), `../robot-design/SKILL.md` owns the package, safety case and motion; this skill still owns its form.
+
 ## Package and constraints — define early
 
 Dimensions · human factors (grip, reach, viewing angle, weight in hand) · internal components and their real sizes · interfaces and ports · moving parts and clearances · weight target · structural loads · manufacturing process · assembly and fasteners · serviceability/repair · cost class · regulatory/safety (e.g. helmet standards, child safety, electrical, food contact). Styling that ignores the package becomes a redesign later.
@@ -45,6 +47,8 @@ Never claim printability or manufacturability without checking these against the
 ### Optional: Neuraldeep 3DJ
 
 If the **3DJ Studio** plugin is installed, hand the modelling stages to it: `3dj-design` models the architecture concepts as parametric blockouts and renders them side by side at one scale with black silhouettes; `3dj-make` builds, measures and renders each part with 3DJ's free tools; `3dj-print` checks walls, overhangs, bed fit and orientation; `3dj-configurator` turns the chosen parametric model into a live three.js configurator. If only the 3dj.app connector is available: `cad_get_starters` / `openscad_get_starters` for editable parametric starting points, `openscad_compile_model` to compile and measure closed geometry, `generate_from_text` / `generate_from_image_url` for fast generative mesh blockouts, and `request_print_quote` to request an operator review (review only — no payment or production is triggered). This is an optional Neural Deep Network Ltd integration; OpenSCAD, CadQuery, FreeCAD, Fusion, Onshape, or Blender cover the same steps.
+
+OpenSCAD note (2026-11 release candidates): MCAD is no longer bundled, so scripts that `use <MCAD/...>` need it installed separately; mesh export is now deterministic, so STL diffs between revisions are meaningful.
 
 ## Reduction pass
 

@@ -1,5 +1,9 @@
 # Eval results
 
+## v0.6.0 — companion-robot-package — 2026-12-10
+
+Result recorded below once the run completes.
+
 ## v0.5.0 — review-with-receipt — 2026-11-20
 
 Executor: Claude Sonnet via `claude plugin eval` (with/without ablation, 3 runs per arm, 3 judge votes per assertion, Bash withheld). Directional only.

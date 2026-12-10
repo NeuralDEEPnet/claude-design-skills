@@ -1,6 +1,6 @@
 ---
 name: design-studio
-description: Neuraldeep Design Studio — a professional multidisciplinary design process for websites, apps and dashboards, still images and key art, physical and 3D-printable products, motion and video, and VR/AR/virtual worlds, with a Design Receipt (measured checks, traceability, not-done list, AI-use disclosure) on every deliverable. Use whenever someone asks to design, redesign, art-direct, critique, review, audit, or plan the look and feel of something — including vague briefs like "make it look premium", "design a landing page", "make a printable robot", "storyboard a launch video", or "build a VR showroom" — and for launches that span several media. Do not use for purely mechanical edits with no design decision (e.g. "change the button to blue", "resize these photos").
+description: Neuraldeep Design Studio — a professional multidisciplinary design process for websites, apps and dashboards, still images and key art, physical and 3D-printable products, robots, motion and video, and VR/AR/virtual worlds, with a Design Receipt (measured checks, traceability, not-done list, AI-use disclosure) on every deliverable. Use whenever someone asks to design, redesign, art-direct, critique, review, audit, or plan the look and feel of something — including vague briefs like "make it look premium", "design a landing page", "make a printable robot", "design a companion robot", "set up ROS 2 and a sim for this arm", "storyboard a launch video", or "build a VR showroom" — and for launches that span several media. Do not use for purely mechanical edits with no design decision (e.g. "change the button to blue", "resize these photos").
 ---
 
 # Design Studio
@@ -22,6 +22,8 @@ This file routes the work. The detail lives in `references/`; read only what the
 | `references/software-design.md` | Websites, apps, dashboards, design systems, coded UI |
 | `references/image-design.md` | Key art, posters, product images, prompts for image models, logos/identity |
 | `references/3d-object-design.md` | Physical products, enclosures, robots, 3D printing, packaging structure |
+| `references/robot-design.md` | Robots as products: arms, companion and mobile robots, expressive machines — package, actuators, safety case, HRI, printable structure |
+| `references/robot-software.md` | ROS 2 architecture, canonical URDF, simulation, teleop and data, policies, deployment; with `references/cad-to-description.md` and the dated `references/robot-stack-2026.md` |
 | `references/motion-pictures.md` | Product films, ads, animation, UI motion languages |
 | `references/virtual-worlds.md` | VR/AR/MR, WebXR, 3D environments, social worlds |
 | `references/design-director.md` | The project spans two or more of the media above |
