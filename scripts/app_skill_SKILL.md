@@ -21,7 +21,7 @@ This file routes the work. The detail lives in `references/`; read only what the
 | `references/learning-loop.md` | The user asks to improve these skills from a lesson learned |
 | `references/software-design.md` | Websites, apps, dashboards, design systems, coded UI |
 | `references/image-design.md` | Key art, posters, product images, prompts for image models, logos/identity |
-| `references/3d-object-design.md` | Physical products, enclosures, robots, 3D printing, packaging structure |
+| `references/3d-object-design.md` | Physical products, enclosures, robot shells, 3D printing, packaging structure |
 | `references/robot-design.md` | Robots as products: arms, companion and mobile robots, expressive machines — package, actuators, safety case, HRI, printable structure |
 | `references/robot-software.md` | ROS 2 architecture, canonical URDF, simulation, teleop and data, policies, deployment; with `references/cad-to-description.md` and the dated `references/robot-stack-2026.md` |
 | `references/motion-pictures.md` | Product films, ads, animation, UI motion languages |
