@@ -1,5 +1,14 @@
 # Changelog
 
+## v0.6.0 — Robotics — 2026-12-10
+
+- **New skill `robot-design`**: robots as products. Mission profile before form; package with DOF, shown torque calculations, actuator classes with rated figures, sensing, compute tier, power and mass budget; motion DNA; architecture concepts that differ in kinematic topology; printable-structure rules; a safety case table that names ISO 10218-1/-2:2025, ISO 13849-1 PL targets, ISO 3691-4, ISO 13482, the EU Machinery Regulation 2023/1230 and battery rules without reproducing licensed biomechanical limits; HRI rules from the evidence (legibility, trust, proxemics, anticipation cues); a prototype ladder that starts with one measured joint. `references/stack-2026.md` holds every version, price and standard used, dated and tagged.
+- **New skill `robot-software`**: ROS 2 architecture with an LTS choice, a stop chain independent of the policy, one canonical URDF with generated derivatives, simulation with real rates and a latency model, sim-to-real starting points, teleop and LeRobot datasets, a policy ladder from scripted to large VLA with evaluation protocols, Jetson deployment, tests. `references/cad-to-description.md` is the CAD-to-URDF pipeline with checks (collision hulls, inertia validity, limits, three-pose chain check, converter versions), which no public skill catalog covered.
+- Director routes robots; 3d-object-design hands actuated objects on; design-review loads URDFs; the Design Receipt gains a robot check list and a `robot` medium.
+- Design-side updates from the December 2026 landscape: AI-use disclosure uses the EU transparency Code of Practice labels and states C2PA preservation; software receipts target WCAG 2.2 AA as the EN 301 549 v4.1.1 baseline with the OJEU-citation caveat; DTCG 2025.10 named as the token format; OpenSCAD 2026.11 MCAD unbundling noted.
+- Evals: graded case `companion-robot-package` (9 checks), tasks robot-01…04, 8 trigger queries.
+- Landscape survey of public design and robotics skills recorded in `docs/RESEARCH-SOURCES.md` (what exists, what pairs well, what nobody covered).
+
 ## Unreleased — 2026-11-21
 
 - 3DJ Studio entry 0.12.0, which removes AI generation for the Claude directory's policy: the plugin connects to 3DJ's CAD endpoint (`/api/mcp/cad`) and drops the `3dj-concept` skill. The app skill no longer bundles `references/3dj/concept.md` (the build script would otherwise fail on the missing skill), the router and `3d-object-design` point to `3dj-configurator` instead, and the README and integrations doc match.
