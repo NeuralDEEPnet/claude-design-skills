@@ -1,0 +1,78 @@
+[
+  {
+    "file": "ndn-skyfacet_body_r2_1-24.3mf",
+    "size_mm": [
+      187.5,
+      80.161,
+      44.496
+    ],
+    "faces": 45876,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_cm3": 362.434,
+    "degenerate_faces": 0,
+    "fits_bed_as_oriented": true,
+    "overhang_area_pct": 4.1,
+    "bed_contact_mm2": 11168.1,
+    "wall_p05_mm": 0.6,
+    "thin_sample_pct": 6.7,
+    "flags": [
+      "CHECK 6.7% of sampled surface is thinner than 1.2 mm (5th percentile 0.6 mm)"
+    ],
+    "verdict": "REVIEW"
+  },
+  {
+    "file": "ndn-skyfacet_wheel_r2_1-24.3mf",
+    "size_mm": [
+      32.6,
+      32.6,
+      14.0
+    ],
+    "faces": 7048,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_cm3": 10.741,
+    "degenerate_faces": 0,
+    "fits_bed_as_oriented": true,
+    "overhang_area_pct": 4.8,
+    "bed_contact_mm2": 755.4,
+    "wall_p05_mm": 1.69,
+    "thin_sample_pct": 0.0,
+    "flags": [],
+    "verdict": "CLEAN"
+  },
+  {
+    "file": "ndn-skyfacet_axle_r2_1-24.3mf",
+    "size_mm": [
+      72.4,
+      5.0,
+      4.0
+    ],
+    "faces": 164,
+    "bodies": 1,
+    "watertight": true,
+    "winding_consistent": true,
+    "volume_cm3": 1.272,
+    "degenerate_faces": 0,
+    "fits_bed_as_oriented": true,
+    "overhang_area_pct": 3.1,
+    "bed_contact_mm2": 216.5,
+    "wall_p05_mm": 4.95,
+    "thin_sample_pct": 0.0,
+    "flags": [],
+    "verdict": "CLEAN"
+  }
+]
+WARN  ndn-skyfacet_body_r2_1-24.stl  (0 fail, 19 warn layers)
+   warn z 0.10: 3.9 mm2 thinner than 0.4 mm (slicer drops it)
+   warn z 0.30: 3.9 mm2 thinner than 0.4 mm (slicer drops it)
+   warn z 0.50: 3.9 mm2 thinner than 0.4 mm (slicer drops it)
+   warn z 27.70: 0.7 mm2 thinner than 0.4 mm (slicer drops it)
+   warn z 27.90: 1.5 mm2 thinner than 0.4 mm (slicer drops it)
+   warn z 28.10: 2.8 mm2 thinner than 0.4 mm (slicer drops it)
+   warn z 28.30: 1.2 mm2 thinner than 0.4 mm (slicer drops it)
+   warn z 28.90: 0.5 mm2 thinner than 0.4 mm (slicer drops it)
+PASS  ndn-skyfacet_wheel_r2_1-24.stl  (0 fail, 0 warn layers)
+PASS  ndn-skyfacet_axle_r2_1-24.stl  (0 fail, 0 warn layers)
