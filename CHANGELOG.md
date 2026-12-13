@@ -11,6 +11,7 @@
 
 ## Unreleased — 2026-11-21
 
+- 3DJ Studio entry 0.12.3. Its 0.12.1–0.12.3 fix the Claude directory's findings on 0.12.0 for the appeal: the configurator no longer writes a page that loads 3DJ's runtime scripts (it shares the published link instead), text- and image-to-3D keywords are gone, the plugin ships only its own files, and OAuth is the only sign-in it describes. The app skill is rebuilt with the updated `configurator.md`, `tools.md` and `brep-cad.md`, and the router and README no longer offer an embeddable page.
 - 3DJ Studio entry 0.12.0, which removes AI generation for the Claude directory's policy: the plugin connects to 3DJ's CAD endpoint (`/api/mcp/cad`) and drops the `3dj-concept` skill. The app skill no longer bundles `references/3dj/concept.md` (the build script would otherwise fail on the missing skill), the router and `3d-object-design` point to `3dj-configurator` instead, and the README and integrations doc match.
 - 3DJ Studio entry 0.11.4. Its 0.11.3 keeps the plugin to its own connector, and 0.11.4 restores the `displayName` that 0.11.2 dropped.
 - 3DJ Studio entry 0.11.1, which fixes the Claude directory's findings: no unrecognized `plugin.json` fields and no install or download-and-run commands. The app skill is rebuilt with the updated `references/3dj/configurator.md`.
