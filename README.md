@@ -51,7 +51,7 @@ With **3DJ Studio** installed:
 | **3dj-make** | Functional printable parts — written, compiled, measured, rendered and handed over with named knobs |
 | **3dj-design** | Objects designed through three modelled directions compared at the same scale, then developed |
 | **3dj-print** | Print checks, orientation, slicer starting points, 3DJ operator quotes (review only) |
-| **3dj-configurator** | Live three.js product configurators from a parametric model: inline, share link or embeddable page |
+| **3dj-configurator** | Live three.js product configurators from a parametric model: inline or as a share link |
 
 ## Core process
 
